@@ -1,6 +1,6 @@
 # Controle de Estoque para Bar
 
-Um sistema simples de controle de estoque desenvolvido para auxiliar barmen a gerenciar itens utilizados no bar com facilidade e eficiência, armazenando os dados diretamente no navegador.
+Um sistema simples de controle de estoque desenvolvido para auxiliar barman a gerenciar itens utilizados no bar com facilidade e eficiência, armazenando os dados diretamente no navegador.
 
 ---
 
